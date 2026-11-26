@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terhubung Belum Tentu Belajar: Main dan Pahami Ketimpangan Pendidikan Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1EFFF;--surf:#fff;--ink:#16163A;--mute:#4A4A72;--blue:#3D5AFE;--sun:#FFC933;--mint:#12B886;--pink:#FF5C8A;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12122B;--surf:#1E1E45;--ink:#F1F0FF;--mute:#B4B4DC;--blue:#8C9DFF;--sun:#FFD45C;--mint:#3DD9A8;--pink:#FF8AAA;--on:#12122B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12122B;--surf:#1E1E45;--ink:#F1F0FF;--mute:#B4B4DC;--blue:#8C9DFF;--sun:#FFD45C;--mint:#3DD9A8;--pink:#FF8AAA;--on:#12122B;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Unbounded,"Segoe UI",system-ui,sans-serif;margin:0 0 12px;line-height:1.12}
+h1{font-size:clamp(2rem,5.6vw,3.8rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3.6vw,2.2rem);font-weight:800}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0 0 12px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:3px solid var(--ink)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;overflow-x:auto}
+nav b{font:800 1rem Unbounded,system-ui,sans-serif;white-space:nowrap}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap}
+nav a:hover{background:var(--sun);color:#16163A}
+nav i{font-style:normal;background:var(--ink);color:var(--bg);border-radius:50%;display:inline-block;width:1.4em;height:1.4em;text-align:center;margin-right:6px;font-size:.8rem;line-height:1.4em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:48px 0 36px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.lead{font-size:1.15rem;color:var(--mute);max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn,button{font:700 1rem Figtree,system-ui,sans-serif;color:var(--ink);background:var(--surf);border:3px solid var(--ink);border-radius:12px;padding:12px 20px;cursor:pointer;text-decoration:none;box-shadow:4px 4px 0 var(--ink);min-height:48px}
+.btn.p{background:var(--sun);color:#16163A}
+.btn:hover,button:hover:not(:disabled){transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+button:disabled{cursor:default}
+.card{background:var(--surf);border:3px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink);padding:22px}
+.swap{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.swap button{padding:8px 14px;min-height:44px;font-size:.95rem}
+.tag{display:inline-block;font:700 .82rem Figtree,sans-serif;padding:3px 10px;border-radius:999px;border:2px solid var(--ink);background:var(--mint);color:#16163A}
+.tag.bad{background:var(--pink)}
+#stitle{white-space:nowrap;font-size:clamp(.7rem,3.2vw,1.05rem)}
+#scene ul{margin:0 0 10px;padding-left:1.2em}
+#scene li{margin-bottom:6px}
+.note{font-size:.85rem;color:var(--mute)}
+section{padding:44px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:20px}
+.grid .card{box-shadow:5px 5px 0 var(--c,var(--ink))}
+.pct{float:right;font:800 1.5rem Unbounded,sans-serif}
+.cites{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.cites span{font-size:.8rem;background:var(--bg);border:2px solid var(--ink);border-radius:8px;padding:2px 8px}
+.concl{margin-top:24px;background:var(--sun);color:#16163A;border:3px solid var(--ink);border-radius:14px;padding:16px 20px;font-weight:600}
+.game{max-width:720px}
+.prog{display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px}
+.meter{height:14px;border:3px solid var(--ink);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.meter div{height:100%;width:0;background:var(--blue);transition:width .3s}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opts button{text-align:left;width:100%;font-weight:600}
+.opts button.ok{background:var(--mint);color:#16163A}
+.opts button.no{background:var(--pink);color:#16163A}
+#why{min-height:3.2em}
+.big{font:800 3rem Unbounded,sans-serif}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin:20px 0}
+ol.steps{padding-left:1.3em}ol.steps li{margin-bottom:8px}
+footer{padding:36px 0 60px;border-top:3px solid var(--ink)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover,button:hover:not(:disabled){transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Terhubung≠Belajar</b>
+<ul><li><a href="#masalah">Masalah</a></li><li><a href="#solusi">Solusi</a></li><li><a href="#main">Main</a></li><li><a href="#rujukan">Rujukan</a></li></ul></div></nav>
+
+<main class="w">
+<div class="hero" id="top">
+<div>
+<p class="note">Produk kreatif dari karya tulis ilmiah</p>
+<h1>Sudah terhubung. Sudah belajar?</h1>
+<p class="lead">Digitalisasi pendidikan Indonesia belum meratakan kualitas belajar. Pahami tiga hambatan utamanya, lalu uji pemahamanmu lewat game singkat.</p>
+<div class="btns"><a class="btn p" href="#main">Langsung quiz!</a><a class="btn" href="#masalah">Lihat kajiannya</a></div>
+</div>
+<div class="card" id="scene" aria-live="polite">
+<div class="swap"><span class="tag" id="stag">Kota</span><button id="swap" aria-pressed="false">Pindah ke desa ⇄</button></div>
+<h3 id="stitle">Pembelajaran Digital di Kota</h3>
+<ul id="sl"></ul>
+<p class="note">Ilustrasi sintetis, bukan data sekolah tertentu.</p>
+</div>
+</div>
+
+<section id="masalah" aria-labelledby="h-m">
+<h2 id="h-m">Tiga sisi masalahnya</h2>
+<p>Dari 20 artikel ilmiah (2022–2026), tiga masalah utama muncul paling sering. Persentase menunjukkan porsinya dalam literatur.</p>
+<div class="grid">
+<article class="card" style="--c:var(--blue)"><span class="pct">45%</span><span class="tag">Jaringan</span><h3 style="margin-top:12px">Seberapa merata infrastrukturnya?</h3><p>Rata-rata IMDI naik dari 37,80 (2022) ke 43,34 (2024), tetapi nilai tinggi terpusat di Jawa dan nilai rendah bertahan di Indonesia timur. Dari 643 sekolah, yang negeri dan perkotaan lebih unggul.</p><div class="cites"><span>Jaya dkk., 2024</span><span>Supardi dkk., 2024</span></div></article>
+<article class="card" style="--c:var(--sun)"><span class="pct">35%</span><span class="tag">Guru</span><h3 style="margin-top:12px">Sudah dipakai untuk mengajar?</h3><p>Pada 1.355 guru SMK, akses keterampilan berpengaruh kuat pada pemakaian teknologi. Pada 302 guru SMP, kolaborasi lewat MGMP menumbuhkan inovasi digital.</p><div class="cites"><span>Habibi dkk., 2023</span><span>Pramiasih dkk., 2025</span></div></article>
+<article class="card" style="--c:var(--pink)"><span class="pct">20%</span><span class="tag">Kebijakan</span><h3 style="margin-top:12px">Cukupkah satu aturan untuk semua?</h3><p>Kebijakan inklusif sering sekadar dijalankan untuk memenuhi aturan dan kurang terkoordinasi. Program Indonesia Pintar pun terkendala penyelarasan data.</p><div class="cites"><span>Asadoma dkk., 2025</span><span>Ninghardjanti dkk., 2023</span></div></article>
+</div>
+<div class="concl">Kesimpulan artikel: pemerataan digital butuh pendekatan yang berfokus pada manusia, dengan kerja sama pengembang teknologi, pembuat kebijakan, dan lembaga pendidikan.</div>
+</section>
+
+<section id="solusi" aria-labelledby="h-s">
+<h2 id="h-s">Tiga pilar pemerataan</h2>
+<div class="pillars">
+<div class="card" style="box-shadow:5px 5px 0 var(--sun)"><h3>Guru yang didampingi</h3><p>Pelatihan literasi digital dan pendampingan teknis berkala, lewat wadah seperti MGMP.</p></div>
+<div class="card" style="box-shadow:5px 5px 0 var(--blue)"><h3>Platform yang lentur</h3><p>Tetap optimal di jaringan terbatas, peka budaya setempat, dan ramah peserta didik berkebutuhan khusus.</p></div>
+<div class="card" style="box-shadow:5px 5px 0 var(--mint)"><h3>Perawatan lintas wilayah</h3><p>Pengawasan dan pemeliharaan sarana digital berjalan berkelanjutan, bukan berhenti setelah perangkat dibagikan.</p></div>
+</div>
+<div class="card"><h3>Langkah-Langkah dalam Mengatasi Ketimpangan Akses Pendidikan di Indonesia</h3>
+<p class="note">Ringkasan praktis dari rekomendasi artikel.</p>
+<ol class="steps"><li><b>Petakan kondisi daerah.</b> Sinyal, listrik, dan budaya belajar tiap tempat berbeda.</li><li><b>Tanya kesiapan guru.</b> Apakah mereka bisa mengubah alat jadi pelajaran yang bermakna?</li><li><b>Uji platform di sinyal lemah.</b> Tetap jalan atau tidak?</li><li><b>Rencanakan perawatan.</b> Siapa yang menjaga alat dan melatih ulang guru?</li></ol></div>
+</section>
+
+<section id="main" aria-labelledby="h-g">
+<h2 id="h-g">Quiz</h2>
+<p>Tujuh pertanyaan dalam tiga ronde: mitos atau fakta, pilih langkah pertama, lalu satu soal kebijakan.</p>
+<div class="card game" id="game" aria-live="polite"></div>
+</section>
+
+<section id="rujukan" aria-labelledby="h-r">
+<h2 id="h-r">Metode dan rujukan</h2>
+<p>Studi literatur: artikel ilmiah dicari lewat Google Scholar, kualitasnya diperiksa lewat SINTA dan Scopus, lalu dibaca, dikelompokkan, dan dibandingkan secara deskriptif.</p>
+</section>
+</main>
+
+<footer><div class="w">
+<p><b>Tantangan dan Peluang Teknologi Digital dalam Mengatasi Ketimpangan Akses Pendidikan di Indonesia</b></p>
+<p>Tanisha Alika Hidayat, Fiandhika Rezki Dwinanda, Ahmad Alghifary Hermawan, Dimas Arya Hermawan, Siti Hamidah</p>
+<p class="note">Ilmu Komputer, FPMIPA, Universitas Pendidikan Indonesia, 2026.</p>
+</div></footer>
+
+<script>
+(function(){
+var S={k:["Video interaktif langsung berjalan.","Guru terbiasa membuat soal digital.","Aplikasi dirancang untuk sinyal kuat."],d:["Sinyal ada, tetapi video putus-putus.","Laptop ada, guru belum tahu cara memakainya untuk mengajar.","Aplikasi dibuat seolah semua daerah sinyalnya sama kuat."]};
+var desa=false,sw=document.getElementById("swap"),sl=document.getElementById("sl"),st=document.getElementById("stag");
+function scene(){sl.innerHTML="";(desa?S.d:S.k).forEach(function(t){var li=document.createElement("li");li.textContent=t;sl.appendChild(li)});
+st.textContent=desa?"Desa":"Kota";document.getElementById("stitle").textContent=desa?"Pembelajaran Digital di Desa":"Pembelajaran Digital di Kota";st.className="tag"+(desa?" bad":"");sw.textContent=desa?"Pindah ke kota ⇄":"Pindah ke desa ⇄";sw.setAttribute("aria-pressed",String(desa))}
+sw.addEventListener("click",function(){desa=!desa;scene()});scene();
+
+var Q=[
+{r:"Ronde 1: Mitos atau fakta",q:"Kalau sinyal sudah masuk desa, hasil belajar otomatis naik.",o:["Mitos","Fakta"],a:0,w:"Beberapa desa sudah terhubung internet, tetapi hasil belajarnya jalan di tempat karena pembelajarannya kurang interaktif."},
+{r:"Ronde 1: Mitos atau fakta",q:"Skor IMDI rata-rata Indonesia naik dari 2022 ke 2024.",o:["Mitos","Fakta"],a:1,w:"Naik dari 37,80 menjadi 43,34, tetapi daerah bernilai tinggi masih terpusat di Pulau Jawa."},
+{r:"Ronde 1: Mitos atau fakta",q:"Sekolah yang sudah punya perangkat pasti punya guru yang siap memakainya.",o:["Mitos","Fakta"],a:0,w:"Banyak kasus alatnya sudah ada, tetapi guru tidak tahu cara memakainya untuk mengajar."},
+{r:"Ronde 2: Pilih langkah pertama",q:"Sekolah di pelosok punya banyak laptop, tetapi guru belum pernah membuat konten interaktif.",o:["Beli lebih banyak laptop","Pelatihan dan pendampingan guru","Ganti aplikasi belajar"],a:1,w:"Masalahnya kompetensi, bukan jumlah perangkat. Pendampingan lewat komunitas seperti MGMP membantu."},
+{r:"Ronde 2: Pilih langkah pertama",q:"Aplikasi belajar wajib dipakai semua sekolah, tetapi sinyal di desa sering putus.",o:["Rancang platform yang tetap jalan di jaringan terbatas","Minta siswa pindah ke kota","Tambah jumlah tugas daring"],a:0,w:"Sistem perlu adaptif terhadap kondisi berkapasitas rendah, bukan bias perkotaan."},
+{r:"Ronde 2: Pilih langkah pertama",q:"Laptop sudah dibagikan, tetapi dua tahun kemudian banyak yang rusak tanpa perawatan.",o:["Bagikan laptop baru lagi","Bangun pemeliharaan dan pelatihan SDM berkelanjutan","Biarkan sekolah mengurus sendiri"],a:1,w:"Infrastruktur fisik cepat jadi barang rongsokan tanpa kebijakan pemeliharaan dan pelatihan SDM."},
+{r:"Ronde 3: Soal kebijakan",q:"Pemerintah memakai satu platform yang sama untuk semua daerah. Apa risikonya?",o:["Tidak ada, seragam itu adil","Daerah dan peserta didik dengan kapasitas berbeda, termasuk yang berkebutuhan khusus, tidak terjangkau secara adil","Biayanya pasti lebih mahal"],a:1,w:"Tampilan dan program yang disamaratakan tanpa melihat kapasitas lokal belum mampu merangkul semua kalangan secara adil."}
+];
+var g=document.getElementById("game"),i=0,sc=0;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function show(){g.innerHTML="";
+if(i>=Q.length){var m=sc>=6?"Kamu sudah berpikir seperti perancang kebijakan: teknologi baru berarti jika manusianya siap.":sc>=4?"Sudah baik. Ingat: perangkat dan sinyal baru separuh cerita.":"Wajar. Banyak orang mengira masalahnya hanya alat dan sinyal. Baca lagi empat sisi masalahnya.";
+g.appendChild(el("div","big",sc+" / "+Q.length));g.appendChild(el("p","",m));var b=el("button","","Main lagi");b.onclick=function(){i=0;sc=0;show()};g.appendChild(b);return}
+var q=Q[i],p=el("div","prog");p.appendChild(el("span","",q.r));p.appendChild(el("span","","Soal "+(i+1)+" dari "+Q.length));g.appendChild(p);
+var mt=el("div","meter");var f=el("div");f.style.width=(i/Q.length*100)+"%";mt.appendChild(f);g.appendChild(mt);
+g.appendChild(el("h3","",q.q));var os=el("div","opts"),why=el("p","");why.id="why";var nx=el("button","","Lanjut");nx.style.display="none";
+q.o.forEach(function(t,k){var b=el("button","",t);b.onclick=function(){
+os.querySelectorAll("button").forEach(function(x,j){x.disabled=true;if(j===q.a)x.classList.add("ok")});
+if(k===q.a)sc++;else b.classList.add("no");
+why.textContent=(k===q.a?"Tepat. ":"Belum tepat. ")+q.w;nx.style.display="inline-block";nx.focus()};os.appendChild(b)});
+g.appendChild(os);g.appendChild(why);nx.textContent=i===Q.length-1?"Lihat hasil":"Lanjut";nx.onclick=function(){i++;show()};g.appendChild(nx)}
+show();
+})();
+</script>
+</body>
+</html>
